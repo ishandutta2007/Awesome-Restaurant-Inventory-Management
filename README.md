@@ -44,6 +44,7 @@ Key Capabilities evaluated:
 | **[Apicbase](https://www.apicbase.com/)** | **~$30 Million** (Valuation) | **$149 / month** per outlet (Basic Inventory module) | **14 Days Free Trial** (Limited recipe & stock trial) | Food & beverage management software for multi-outlet restaurants, ghost kitchens, and hotel chains. |
 | **[BlueCart](https://www.bluecart.com/)** | **~$25 Million** (Valuation) | **$99 / month** (Wholesale & Vendor Ordering tier) | **7 Days Free Trial** (Up to 10 orders limit) | Hospitality procurement, wholesale inventory tracking, order management, and distributor communication. |
 | **[SimpleOrder](https://www.simpleorder.com/)** | **~$15 Million** (Valuation) | **$49 / month** per store (Basic Restaurant Plan) | **14 Days Free Trial** (Full feature access) | Online inventory control, automated purchasing, and recipe costing designed for independent restaurants. |
+| **[Food Cost](https://calcul-food-cost.com/)** | Not disclosed (KIPDEV SAS) | **€9.90 / month** (Pro; €89 / year) | **14 days** (card required, no charge before day 15; free no-account calculator; 50 invoice photo/scanned-PDF reads per month) | Online tool for restaurants, bars and caterers (French-language). Supplier invoices forwarded by e-mail (PDF, Factur-X, CSV, receipt photo) are read, discounts are matched to items and ingredient prices are updated. Recipe cards are recalculated (portion cost, food cost %, coefficient, suggested price) with an e-mail alert when a dish exceeds its target. No connection to wholesalers' customer portals. |
 
 ---
 
